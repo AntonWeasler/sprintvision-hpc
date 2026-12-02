@@ -1,0 +1,6 @@
+streamlit>=1.42
+ultralytics>=8.4.0
+opencv-python>=4.8
+pandas>=2.1
+plotly>=5.18
+psutil>=5.9,<8

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Model weights and generated data
+*.pt
+*.onnx
+runs/
+uploads/
+outputs/
+exports/
+data/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
